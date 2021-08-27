@@ -40,8 +40,7 @@ const s3Files = () =>{
     return new Promise(function (resolve, reject){
 
         s3.listObjectsV2(params, function (err, data) {
-            if (err)
-                reject(err);
+            if (err) reject(err);
 
             data.Contents.forEach(function (obj) {
                 arrayFilesS3.push(obj.Key);
@@ -65,34 +64,3 @@ const s3Files = () =>{
 
 
 
-
-/* async function readFile() {
-    try {
-        const s3Data = await readTxtFile();
-        console.log(s3Data);
-    } catch (err) {
-        console.log('Error:', err);
-    }
-}
-
-const readTxtFile = () => {
-    return new Promise(function (resolve, reject) {
-        
-        s3.getObject(params, function (err, data) {
-            if (err) reject(err.message);
-
-            //var data = Buffer.from(data.Body).toString('utf8');
-            resolve(data);
-        });
-
-    });
-}
-
-readFile(); */
-
-/* s3.getObject(params, function(err, data) {
-    if (err) {
-        throw err
-    }
-   console.log(data);
-}) */
