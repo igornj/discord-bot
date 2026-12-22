@@ -1,6 +1,6 @@
 # Uppermoments Discord Bot
 
-Discord bot that replies to the **`/upper`** slash command with a random image from the clan's image base, hosted in [Supabase Storage](https://supabase.com/storage) (public bucket `upperbase`).
+Discord bot that replies to the **`/upper`** slash command with a random image from the clan's image base, hosted in [Supabase Storage](https://supabase.com/storage).
 
 ![alt text](https://raw.githubusercontent.com/igornj/discord-bot/master/errormesageDIIN.jpg)
 
