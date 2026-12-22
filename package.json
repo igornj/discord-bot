@@ -1,13 +1,17 @@
 {
   "name": "discordbotmoments",
   "version": "2.0.0",
-  "description": "A Discord bot that replies to -upper with a random image from the Supabase Storage base",
+  "description": "Discord bot: /upper slash command (Discord Interactions on Vercel) replies with a random image from the Supabase Storage base",
   "main": "app.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node app.js",
     "dev": "nodemon app.js",
-    "migrate:storage": "node scripts/migrate-to-supabase.js"
+    "migrate:storage": "node scripts/migrate-to-supabase.js",
+    "upload:error-image": "node scripts/upload-error-image.js",
+    "register:commands": "node scripts/register-commands.js",
+    "dev:api": "vercel dev",
+    "deploy": "vercel --prod"
   },
   "author": "Igor Nunes",
   "license": "ISC",
@@ -21,6 +25,7 @@
     "node": ">=18"
   },
   "devDependencies": {
-    "nodemon": "^3.1.14"
+    "nodemon": "^3.1.14",
+    "vercel": "^69.6.1"
   }
 }
